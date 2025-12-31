@@ -1,0 +1,55 @@
+### === AMBIENTE VIRTUAL E DEPENDÊNCIAS === ###
+# Ambiente virtual Python (venv, env, .venv)
+venv/
+.env
+.venv/
+
+# Pipenv (gerenciador de pacotes)
+Pipfile.lock
+
+# Poetry (gerenciador de pacotes)
+poetry.lock
+.pypoetry/
+
+### === CONFIGURAÇÕES E ARQUIVOS SENSÍVEIS === ###
+# Variáveis de ambiente (NUNCA versionar senhas/chaves!)
+.env
+.secrets
+config.py  # Se contiver credenciais em plain text
+
+# Configurações do IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+### === ARQUIVOS DO SISTEMA/PYTHON === ###
+# Bytecode Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Instalações do pip
+pip-wheel-metadata/
+
+# Distribuições Python
+*.egg-info/
+dist/
+build/
+
+# MyPy (ferramenta de type checking)
+.mypy_cache/
+
+# PyTest (ferramenta de testes)
+.pytest_cache/
+.coverage
+htmlcov/
+
+
+### === ARQUIVOS DE LOG === ###
+logs/
+*.log
+
+# Windows
+Thumbs.db
