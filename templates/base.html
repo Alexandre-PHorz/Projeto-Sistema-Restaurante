@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rest - 
+    {% block title %}
+        
+    {% endblock %}
+    </title>
+    <link rel="shortcut icon" href="#" type="image/x-icon">
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/main.css') }}">
+    {% block styles %}
+        
+    {% endblock %}
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="" alt="" class="logimg">
+        </div>
+    </header>
+    <div class="kcontainer">
+        {% block content %}
+            
+        {% endblock %}
+    </div>
+</body>
+</html>
