@@ -16,6 +16,7 @@
 ![Vscode](https://img.shields.io/badge/Visual%20Studio-gray?style=for-the-badge)
 --- 
 ## Sobre o Funcionamento do Sistema
-> [!NOTE] > Não esta definido o nome do Sistema, até lá, ele se chamara *Restaurant-system* 
+> [!NOTE]
+> Não esta definido o nome do Sistema, até lá, ele se chamara *Restaurant-system*.
 
 O *Restaurant-system* é um sistema para facilitar aos funcionarios de um restaurante, agilizando e promovendo trazer mais clientes ao estabelicimento.

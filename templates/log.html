@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    Login
+{% endblock %}
+{% block style %}
+    <link rel="stylesheet" href="{{ url_for('static',filename='css/loginc.css')}}">
+{% endblock %}
+{% block content %}
+    <form action="" method="post">
+        <label for="mail">E-Mail: </label>
+        <input type="email" name="" id="mail" required>
+        <label for="pass">Senha: </label>
+        <div class="password-area">
+            <input type="password" name="" id="pass" class="password-input" required>
+            <label for="seepass" id="labpass" style="cursor: pointer;" class="password-icon">
+                <i class="bi bi-eye"></i>
+            </label>
+            <input type="checkbox" name="" id="seepass" style="display:none">
+        </div>
+
+        <p><a href=" ">Esqueci minha senha</a></p>
+
+
+
+
+        <button type="submit">Entrar</button>
+    </form>
+{% endblock %}
+{% block script %}
+    <script src="{{ url_for('static',filename='js/showpass.js' ) }}"></script>
+{% endblock %}

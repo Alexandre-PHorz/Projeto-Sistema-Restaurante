@@ -1,0 +1,12 @@
+.password-area{
+    border: 2px solid #000;
+    background-color: antiquewhite;
+    padding: 10px;
+}
+.password-input{
+    border: none;
+}
+
+/*
+Ele não está carregando no html
+*/
