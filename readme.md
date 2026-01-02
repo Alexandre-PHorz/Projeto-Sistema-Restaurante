@@ -1,7 +1,7 @@
 # Sistema de Restaurante
 
 ![https://img.shields.io/badge/Status-Em%20pre--Desenvolvimento-blue?style=for-the-badge](https://img.shields.io/badge/Status-Em%20pre--Desenvolvimento-blue?style=for-the-badge)
-![License](https://img.shields.io/badge/Licensa-Apache%202.0-red?style=for-the-badge)
+![License](https://img.shields.io/badge/Licença-GPL--3.0-red?style=for-the-badge)
 
 ---
 ### Tecnologias usadas
